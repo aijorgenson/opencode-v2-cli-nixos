@@ -1,13 +1,13 @@
 {
-  "version": "2.4.2",
+  "version": "2.4.3",
   "sources": {
     "x86_64-linux": {
-      "url": "https://opencode.ai/files/bin/2.4.2/opencode-linux-x64.tar.gz",
-      "hash": "sha256-RSkSKI+TTRdxvVvQ2GEbo6atw9s6wzM8N/rPNzdwumY="
+      "url": "https://opencode.ai/files/bin/2.4.3/opencode-linux-x64.tar.gz",
+      "hash": "sha256-G/UJ6AVbAGk78U0WI/10cSp8bBB1ZeKs84BElE51Ndc="
     },
     "aarch64-linux": {
-      "url": "https://opencode.ai/files/bin/2.4.2/opencode-linux-arm64.tar.gz",
-      "hash": "sha256-v40Y3ehyJGKTQf85jnbHwXIWubQGr/xyi2waXBNqv5M="
+      "url": "https://opencode.ai/files/bin/2.4.3/opencode-linux-arm64.tar.gz",
+      "hash": "sha256-bHOQo5GRewwkGhUwsu+0CsclXZosSd02P1x9yBeK2us="
     }
   }
 }
